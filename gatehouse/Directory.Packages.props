@@ -4,5 +4,6 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
   </PropertyGroup>
   <ItemGroup>
+   <PackageVersion Include="ModelContextProtocol.ASPNetCore" Version="2.3.1" /> 
   </ItemGroup>
 </Project>
